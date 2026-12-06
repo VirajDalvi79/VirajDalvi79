@@ -17,28 +17,37 @@
   </a>
 </p>
 
----
+<br/>
 
-### 👋 About Me
+<!-- 01 · ABOUT ME -->
+<a id="about"></a>
+<p align="center">
+  <img src="./assets/section-about.svg" width="100%" alt="01 · About Me" />
+</p>
 
-I'm **Viraj Dalvi**, a **B.Sc. Data Science** student based in **Mumbai, India**, focused on becoming an **Applied AI Engineer**. I enjoy taking AI models out of notebooks and turning them into reliable, low-latency software systems—from agentic orchestration and multimodal pipelines to real-time APIs and full-stack applications.
+<p align="center">
+  <a href="https://github.com/VirajDalvi79">
+    <img src="./assets/about-hero.svg" width="100%" alt="Viraj Dalvi — Applied AI Engineer in Mumbai building end-to-end AI systems" />
+  </a>
+</p>
 
-- 🧠 **Core Focus**: Building practical **AI systems**—agent architectures, deterministic + LLM hybrid routing, structured tool execution, memory systems, and edge-to-dashboard intelligence.
-- ⚙️ **Engineering Mindset**: Latency-aware design, clean API contracts (`FastAPI` + `WebSockets`), verification suites, and production-ready architecture.
-- 🌱 **Continuously Exploring**: LLM evaluation, retrieval & memory systems, multimodal speech/vision pipelines, and scalable backend engineering.
-- 📫 **Get in touch**: [virajdalvi209@gmail.com](mailto:virajdalvi209@gmail.com)
+<p align="center">
+  <img src="./assets/about-code.svg" width="100%" alt="about.py — VirajDalvi Applied AI Engineer profile card" />
+</p>
 
----
+<br/>
 
-### 🧩 What I Build
+<!-- 02 · GITHUB STATS -->
+<a id="stats"></a>
+<p align="center">
+  <img src="./assets/section-stats.svg" width="100%" alt="02 · GitHub Stats" />
+</p>
 
-| Area | Focus |
-|---|---|
-| **🤖 Agentic & Multimodal Systems** | Hybrid routing (fast-path + ReAct loops), structured tool calling, persistent temporal memory, and speech/vision integration. |
-| **🌐 AI Backends & Edge Pipelines** | Real-time `FastAPI` + `WebSocket` streaming services, edge inference workflows, and interactive web dashboards. |
-| **🖥️ End-to-End Applications** | Complete Python desktop suites, licensing servers, and data-driven software built for real-world use. |
+<p align="center">
+  <img src="./assets/stats-section.svg" width="100%" alt="GitHub Stats — Profile, Contributions, Numbers, Streak & Languages" />
+</p>
 
----
+<br/>
 
 ### 🚀 Selected Projects
 
@@ -64,25 +73,6 @@ I'm **Viraj Dalvi**, a **B.Sc. Data Science** student based in **Mumbai, India**
   <img src="https://img.shields.io/badge/Streaming-FastAPI%20%26%20WebSockets-10b981?style=for-the-badge" alt="FastAPI and WebSockets" />
   <img src="https://img.shields.io/badge/Data%20Science-Python%20%E2%80%A2%20Analytics%20%E2%80%A2%20ML-f59e0b?style=for-the-badge" alt="Data Science" />
 </p>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VirajDalvi79&theme=tokyonight" alt="GitHub Profile Summary" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VirajDalvi79&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VirajDalvi79&theme=tokyonight" alt="Repos Per Language" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=VirajDalvi79&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,45:312e81,100:0f172a&height=120&section=footer" width="100%" alt="Footer Wave" />

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.42"/>
+      <stop offset="0.7" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="streakGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="barClip"><rect x="740.0" y="680.0" width="610.0" height="12.0" rx="6"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1398" height="918" rx="16" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.2"/>
+
+  <!-- Section 1: Profile + Contribution Spline -->
+  <text x="36" y="42" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#34d399">// PROFILE</text>
+
+  <circle cx="74" cy="96" r="34" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.8"/>
+  <g transform="translate(52 74) scale(1.83)">
+    <path fill="#e6edf3" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+  </g>
+  <text x="128" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="30" font-weight="800" fill="#38bdf8">VirajDalvi79</text>
+  <text x="128" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">Viraj Dalvi</text>
+
+  <line x1="36" y1="150" x2="660" y2="150" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="36" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" fill="#cbd5e1">Contributions in the last year</text>
+  <text x="656" y="182" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="16" font-weight="700" fill="#38bdf8">59</text>
+
+  <line x1="36" y1="198" x2="660" y2="198" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="36" y="226" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" fill="#cbd5e1">Public repositories</text>
+  <text x="656" y="226" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="16" font-weight="700" fill="#38bdf8">8</text>
+
+  <line x1="36" y1="242" x2="660" y2="242" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="36" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" fill="#cbd5e1">Joined GitHub</text>
+  <text x="656" y="270" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="16" font-weight="700" fill="#38bdf8">10 months ago</text>
+
+  <line x1="36" y1="286" x2="660" y2="286" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="36" y="314" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" fill="#cbd5e1">Email</text>
+  <text x="656" y="314" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="15.5" font-weight="600" fill="#38bdf8">virajdalvi209@gmail.com</text>
+
+  <!-- Contribution Area Spline Chart -->
+  <text x="1345.0" y="42" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="13" fill="#cbd5e1">contributions in the last year</text>
+  <line x1="735.0" y1="252.0" x2="1345.0" y2="252.0" stroke="#ffffff" stroke-opacity="0.06"/><text x="1355.0" y="256.0" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="11.5" fill="#6e7681">0</text><line x1="735.0" y1="206.0" x2="1345.0" y2="206.0" stroke="#ffffff" stroke-opacity="0.06"/><text x="1355.0" y="210.0" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="11.5" fill="#6e7681">10</text><line x1="735.0" y1="160.0" x2="1345.0" y2="160.0" stroke="#ffffff" stroke-opacity="0.06"/><text x="1355.0" y="164.0" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="11.5" fill="#6e7681">20</text><line x1="735.0" y1="114.0" x2="1345.0" y2="114.0" stroke="#ffffff" stroke-opacity="0.06"/><text x="1355.0" y="118.0" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="11.5" fill="#6e7681">30</text><line x1="735.0" y1="68.0" x2="1345.0" y2="68.0" stroke="#ffffff" stroke-opacity="0.06"/><text x="1355.0" y="72.0" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="11.5" fill="#6e7681">40</text>
+  <path d="M 735.0 252.0 C 762.7 252.0, 762.7 247.4, 790.5 247.4 C 818.2 247.4, 818.2 252.0, 845.9 252.0 C 873.6 252.0, 873.6 252.0, 901.4 252.0 C 929.1 252.0, 929.1 252.0, 956.8 252.0 C 984.5 252.0, 984.5 104.8, 1012.3 104.8 C 1040.0 104.8, 1040.0 210.6, 1067.7 210.6 C 1095.5 210.6, 1095.5 252.0, 1123.2 252.0 C 1150.9 252.0, 1150.9 233.6, 1178.6 233.6 C 1206.4 233.6, 1206.4 242.8, 1234.1 242.8 C 1261.8 242.8, 1261.8 252.0, 1289.5 252.0 C 1317.3 252.0, 1317.3 201.4, 1345.0 201.4 L 1345.0 252.0 L 735.0 252.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 735.0 252.0 C 762.7 252.0, 762.7 247.4, 790.5 247.4 C 818.2 247.4, 818.2 252.0, 845.9 252.0 C 873.6 252.0, 873.6 252.0, 901.4 252.0 C 929.1 252.0, 929.1 252.0, 956.8 252.0 C 984.5 252.0, 984.5 104.8, 1012.3 104.8 C 1040.0 104.8, 1040.0 210.6, 1067.7 210.6 C 1095.5 210.6, 1095.5 252.0, 1123.2 252.0 C 1150.9 252.0, 1150.9 233.6, 1178.6 233.6 C 1206.4 233.6, 1206.4 242.8, 1234.1 242.8 C 1261.8 242.8, 1261.8 252.0, 1289.5 252.0 C 1317.3 252.0, 1317.3 201.4, 1345.0 201.4" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1012.3" cy="104.8" r="5.5" fill="#0d1117" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="1002.3" y="92.8" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#38bdf8">32 · Jun</text>
+  <text x="735.0" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Jan</text><text x="845.9" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Mar</text><text x="956.8" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">May</text><text x="1067.7" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Jul</text><text x="1178.6" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Sep</text><text x="1289.5" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Nov</text><text x="1345.0" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" fill="#7d8590">Dec</text>
+
+  <!-- Section 2: At a Glance -->
+  <line x1="36" y1="354" x2="1364" y2="354" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="36" y="388" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#34d399">// AT A GLANCE</text>
+  <text x="36" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#f0f6fc">The numbers<tspan fill="#38bdf8">.</tspan></text>
+  <text x="36.0" y="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#38bdf8">1</text><text x="36.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Stars earned</text><text x="36.0" y="538" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#7d8590">across public repos</text><line x1="292.0" y1="444" x2="292.0" y2="546" stroke="#ffffff" stroke-opacity="0.07"/><text x="304.0" y="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#38bdf8">59</text><text x="304.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Contributions</text><text x="304.0" y="538" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#7d8590">last 12 months</text><line x1="560.0" y1="444" x2="560.0" y2="546" stroke="#ffffff" stroke-opacity="0.07"/><text x="572.0" y="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#38bdf8">8</text><text x="572.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Repositories</text><text x="572.0" y="538" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#7d8590">public on GitHub</text><line x1="828.0" y1="444" x2="828.0" y2="546" stroke="#ffffff" stroke-opacity="0.07"/><text x="840.0" y="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#38bdf8">17</text><text x="840.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Active days</text><text x="840.0" y="538" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#7d8590">in the last year</text><line x1="1096.0" y1="444" x2="1096.0" y2="546" stroke="#ffffff" stroke-opacity="0.07"/><text x="1108.0" y="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#38bdf8">4</text><text x="1108.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Languages</text><text x="1108.0" y="538" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#7d8590">used across repos</text>
+
+  <!-- Section 3: Streak + Languages -->
+  <line x1="36" y1="578" x2="1364" y2="578" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Left: Streak -->
+  <text x="36" y="612" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#34d399">// STREAK</text>
+  <text x="36" y="648" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#f0f6fc">Every day counts<tspan fill="#38bdf8">.</tspan></text>
+
+  <circle cx="114" cy="776" r="64" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+  <circle cx="114" cy="776" r="64" fill="none" stroke="url(#streakGlow)" stroke-width="6" stroke-linecap="round" stroke-dasharray="320 420" transform="rotate(-90 114 776)"/>
+  <text x="114" y="776" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="40" font-weight="800" fill="#38bdf8">1</text>
+  <text x="114" y="804" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">DAYS</text>
+
+  <text x="242" y="714" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Total</text>
+  <text x="378" y="714" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">59 <tspan font-size="13.5" font-weight="500" fill="#7d8590">in last year</tspan></text>
+
+  <line x1="242" y1="736" x2="656" y2="736" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="242" y="772" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Current</text>
+  <text x="378" y="772" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">1 days <tspan font-size="13.5" font-weight="500" fill="#7d8590">Dec 06</tspan></text>
+
+  <line x1="242" y1="794" x2="656" y2="794" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="242" y="830" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Longest</text>
+  <text x="378" y="830" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">4 days <tspan font-size="13.5" font-weight="500" fill="#7d8590">Jul 07 – Jul 10</tspan></text>
+
+  <!-- Right: Languages -->
+  <line x1="698" y1="598" x2="698" y2="886" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="740" y="612" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#34d399">// LANGUAGES</text>
+  <text x="740" y="648" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#f0f6fc">What I write<tspan fill="#38bdf8">.</tspan></text>
+
+  <g clip-path="url(#barClip)"><rect x="740.0" y="680.0" width="568.5" height="12.0" fill="#3572A5"/><rect x="1308.5" y="680.0" width="37.2" height="12.0" fill="#f1e05a"/><rect x="1345.7" y="680.0" width="4.0" height="12.0" fill="#e34c26"/><rect x="1349.7" y="680.0" width="4.0" height="12.0" fill="#563d7c"/></g>
+  <circle cx="747" cy="719" r="6" fill="#3572A5"/><text x="762" y="724" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">Python <tspan fill="#38bdf8">93.2%</tspan></text><circle cx="1047" cy="719" r="6" fill="#f1e05a"/><text x="1062" y="724" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">JavaScript <tspan fill="#38bdf8">6.1%</tspan></text><circle cx="747" cy="753" r="6" fill="#e34c26"/><text x="762" y="758" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">HTML <tspan fill="#38bdf8">0.5%</tspan></text><circle cx="1047" cy="753" r="6" fill="#563d7c"/><text x="1062" y="758" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">CSS <tspan fill="#38bdf8">0.1%</tspan></text>
+
+  <circle cx="792" cy="856" r="34" fill="none" stroke="#1e293b" stroke-width="13"/>
+  <circle cx="792" cy="856" r="34.0" fill="none" stroke="#3572A5" stroke-width="13" stroke-dasharray="199.10 213.63" stroke-dashoffset="-0.00" transform="rotate(-90 792 856)"/><circle cx="792" cy="856" r="34.0" fill="none" stroke="#f1e05a" stroke-width="13" stroke-dasharray="13.03 213.63" stroke-dashoffset="-199.10" transform="rotate(-90 792 856)"/><circle cx="792" cy="856" r="34.0" fill="none" stroke="#e34c26" stroke-width="13" stroke-dasharray="1.07 213.63" stroke-dashoffset="-212.13" transform="rotate(-90 792 856)"/><circle cx="792" cy="856" r="34.0" fill="none" stroke="#563d7c" stroke-width="13" stroke-dasharray="0.21 213.63" stroke-dashoffset="-213.20" transform="rotate(-90 792 856)"/>
+  <text x="846" y="852" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#34d399">PRIMARY STACK</text>
+  <text x="846" y="874" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="600" fill="#cbd5e1">Python · FastAPI · JavaScript · Data Science</text>
+</svg>
