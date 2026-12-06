@@ -663,18 +663,18 @@ def build_stats_section_svg(data: dict[str, Any]) -> str:
   <circle cx="114" cy="776" r="64" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
   <circle cx="114" cy="776" r="64" fill="none" stroke="url(#streakGlow)" stroke-width="6" stroke-linecap="round" stroke-dasharray="320 420" transform="rotate(-90 114 776)"/>
   <text x="114" y="776" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="40" font-weight="800" fill="#38bdf8">{streaks["current"]}</text>
-  <text x="114" y="804" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">DAYS</text>
+  <text x="114" y="804" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">{"DAY" if streaks["current"] == 1 else "DAYS"}</text>
 
   <text x="242" y="714" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Total</text>
   <text x="378" y="714" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">{data["total_contribs"]} <tspan font-size="13.5" font-weight="500" fill="#7d8590">in last year</tspan></text>
 
   <line x1="242" y1="736" x2="656" y2="736" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="242" y="772" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Current</text>
-  <text x="378" y="772" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">{streaks["current"]} days <tspan font-size="13.5" font-weight="500" fill="#7d8590">{_esc(streaks["current_range"])}</tspan></text>
+  <text x="378" y="772" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">{streaks["current"]} {"day" if streaks["current"] == 1 else "days"} <tspan font-size="13.5" font-weight="500" fill="#7d8590">{_esc(streaks["current_range"])}</tspan></text>
 
   <line x1="242" y1="794" x2="656" y2="794" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="242" y="830" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">Longest</text>
-  <text x="378" y="830" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">{streaks["longest"]} days <tspan font-size="13.5" font-weight="500" fill="#7d8590">{_esc(streaks["longest_range"])}</tspan></text>
+  <text x="378" y="830" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#38bdf8">{streaks["longest"]} {"day" if streaks["longest"] == 1 else "days"} <tspan font-size="13.5" font-weight="500" fill="#7d8590">{_esc(streaks["longest_range"])}</tspan></text>
 
   <!-- Right: Languages -->
   <line x1="698" y1="598" x2="698" y2="886" stroke="#ffffff" stroke-opacity="0.07"/>

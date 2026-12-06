@@ -36,3 +36,4 @@ jobs:
             git commit -m "chore: refresh live GitHub profile SVGs"
             git push
           fi
+
