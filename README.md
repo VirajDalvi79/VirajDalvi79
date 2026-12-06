@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0284c7&height=200&section=header&text=Viraj%20Dalvi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Data%20Science&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Viraj Dalvi Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:4338ca,100:06b6d4&height=210&section=header&text=Viraj%20Dalvi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Data%20Science&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Viraj Dalvi Banner" />
 </div>
 
 <div align="center">
@@ -85,5 +85,5 @@ I'm **Viraj Dalvi**, a **B.Sc. Data Science** student based in **Mumbai, India**
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e1b4b,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:06b6d4,50:4338ca,100:0f172a&height=130&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
 </div>
