@@ -2,7 +2,14 @@ name: Update Profile SVGs
 
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_profile_svgs.py"
+      - ".github/workflows/update-profile.yml"
+  repository_dispatch:
+    types: [profile-sync]
   workflow_dispatch:
 
 permissions:
@@ -25,15 +32,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_profile_svgs.py
 
-      - name: Commit updated SVGs if changed
+      - name: Commit updated SVGs and README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.com"
-          git add assets/
+          git add assets/ README.md
           if git diff --cached --quiet; then
-            echo "No SVG updates."
+            echo "No profile updates."
           else
-            git commit -m "chore: refresh live GitHub profile SVGs"
+            git commit -m "chore: refresh live GitHub profile SVGs and projects"
             git push
           fi
 

@@ -51,12 +51,16 @@
 
 ### 🚀 Selected Projects
 
+<!-- PROJECTS:START -->
 | Project | Stack | Overview |
 |---|---|---|
-| **[🤖 Luna-AI](https://github.com/VirajDalvi79/Luna-AI)** | `Python` · `FastAPI` · `WebSockets` | Hybrid AI agent framework combining `<10ms` deterministic routing, ReAct tool execution, JSON/JSONL temporal memory, speech/vision tools, and streaming APIs. |
-| **[🌐 civicai-edge](https://github.com/VirajDalvi79/civicai-edge)** & **[civic-ai-dashboard](https://github.com/VirajDalvi79/civic-ai-dashboard)** | `Python` · `JavaScript` | Edge AI processing paired with an interactive frontend dashboard for civic AI workflows. |
-| **[🖥️ CoachPro](https://github.com/VirajDalvi79/CoachPro)** & **[CoachPro-License-Server](https://github.com/VirajDalvi79/CoachPro-License-Server)** | `Python` | Full-featured desktop management application for coaching institutes (attendance, fees, exams, report cards) with a companion license server. |
-| **[✈️ AeroTech](https://github.com/VirajDalvi79/AeroTech)** | `Engineering` | Applied technical exploration and system development project. |
+| **[FastAPI-chatbot](https://github.com/VirajDalvi79/FastAPI-chatbot)** | `Python` | Lightweight local AI assistant API built with Ollama (`qwen2.5:3b`), Pydantic v2 intent routing, and FastAPI. |
+| **[Luna-AI](https://github.com/VirajDalvi79/Luna-AI)** | `Python` | Hybrid AI agent framework combining `<10ms` deterministic routing, ReAct tool execution, temporal memory, speech/vision tools, and streaming APIs. |
+| **[civic-ai-dashboard](https://github.com/VirajDalvi79/civic-ai-dashboard)** | `JavaScript` | Frontend dashboard interface paired with civic AI workflows. |
+| **[civicai-edge](https://github.com/VirajDalvi79/civicai-edge)** | `Python` | Edge AI processing component for civic AI workflows. |
+| **[AeroTech](https://github.com/VirajDalvi79/AeroTech)** | `Engineering` | Applied technical exploration and system development project. |
+| **[CoachPro-License-Server](https://github.com/VirajDalvi79/CoachPro-License-Server)** | `Python` | Companion licensing server built for the CoachPro desktop ecosystem. |
+<!-- PROJECTS:END -->
 
 ---
 

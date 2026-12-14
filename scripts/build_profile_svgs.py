@@ -178,9 +178,59 @@ def _human_joined(created_iso: str) -> str:
         return "2026"
 
 
+REPO_SUMMARIES: dict[str, tuple[str, str]] = {
+    "FastAPI-chatbot": (
+        "FastAPI + Pydantic local AI chatbot",
+        "Lightweight local AI assistant API built with Ollama (`qwen2.5:3b`), Pydantic v2 intent routing, and FastAPI.",
+    ),
+    "Luna-AI": (
+        "Hybrid ReAct + fast-path AI assistant",
+        "Hybrid AI agent framework combining `<10ms` deterministic routing, ReAct tool execution, temporal memory, speech/vision tools, and streaming APIs.",
+    ),
+    "civic-ai-dashboard": (
+        "Interactive civic AI web dashboard",
+        "Frontend dashboard interface paired with civic AI workflows.",
+    ),
+    "civicai-edge": (
+        "Edge AI inference pipeline in Python",
+        "Edge AI processing component for civic AI workflows.",
+    ),
+    "CoachPro": (
+        "Desktop management suite + license API",
+        "Full-featured desktop management application for coaching institutes (attendance, fees, exams, report cards).",
+    ),
+    "CoachPro-License-Server": (
+        "Companion licensing server in Python",
+        "Companion licensing server built for the CoachPro desktop ecosystem.",
+    ),
+    "AeroTech": (
+        "Applied engineering & tech project",
+        "Applied technical exploration and system development project.",
+    ),
+}
+
+
+def _truncate(text: str, limit: int) -> str:
+    clean = re.sub(r"\s+", " ", (text or "").strip())
+    if len(clean) <= limit:
+        return clean
+    return clean[: max(1, limit - 1)].rstrip() + "…"
+
+
+def _repo_summary(repo: dict[str, Any]) -> tuple[str, str]:
+    name = str(repo.get("name") or "")
+    lang = str(repo.get("language") or "Software")
+    desc = str(repo.get("description") or "").strip()
+    if name in REPO_SUMMARIES:
+        return REPO_SUMMARIES[name]
+    if desc:
+        return _truncate(desc, 38), _truncate(desc, 150)
+    return f"{lang} project on GitHub", f"{lang} repository on GitHub."
+
+
 def _fetch_profile_data() -> dict[str, Any]:
     user = _fetch_json(f"https://api.github.com/users/{USERNAME}")
-    repos = _fetch_json(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated")
+    repos = _fetch_json(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=pushed")
     if not isinstance(repos, list):
         repos = []
 
@@ -221,6 +271,25 @@ def _fetch_profile_data() -> dict[str, Any]:
     streaks = _compute_streaks(days)
     monthly = _monthly_series(days)
 
+    project_repos = [
+        r for r in repos
+        if not r.get("fork") and str(r.get("name") or "").lower() != USERNAME.lower()
+    ]
+    project_repos.sort(key=lambda r: str(r.get("pushed_at") or r.get("updated_at") or ""), reverse=True)
+
+    recent_repos: list[dict[str, str]] = []
+    for r in project_repos:
+        short_blurb, full_blurb = _repo_summary(r)
+        recent_repos.append(
+            {
+                "name": str(r.get("name") or ""),
+                "url": str(r.get("html_url") or f"https://github.com/{USERNAME}/{r.get('name', '')}"),
+                "language": str(r.get("language") or "Engineering"),
+                "short": short_blurb,
+                "full": full_blurb,
+            }
+        )
+
     return {
         "name": user.get("name") or "Viraj Dalvi",
         "login": user.get("login") or USERNAME,
@@ -235,6 +304,7 @@ def _fetch_profile_data() -> dict[str, Any]:
         "streaks": streaks,
         "monthly": monthly,
         "languages": lang_breakdown,
+        "recent_repos": recent_repos,
     }
 
 
@@ -298,18 +368,16 @@ def build_about_hero_svg(data: dict[str, Any]) -> str:
             f'<text x="{kx+20}" y="308" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif" font-size="13" fill="#7d8590">{_esc(sub)}</text>'
         )
 
-    now_building = [
-        ("Luna-AI", "Hybrid ReAct + fast-path AI assistant", 400, 396),
-        ("civicai-edge", "Edge AI inference pipeline in Python", 894, 396),
-        ("civic-ai-dashboard", "Interactive civic AI web dashboard", 400, 444),
-        ("CoachPro", "Desktop management suite + license API", 894, 444),
-    ]
+    slots = [(400, 396), (894, 396), (400, 444), (894, 444)]
+    recent = (data.get("recent_repos") or [])[:4]
     nb_svg = []
-    for repo, desc, bx, by in now_building:
+    for item, (bx, by) in zip(recent, slots):
+        repo_name = _truncate(item["name"], 20)
+        desc = _truncate(item["short"], 36)
         nb_svg.append(
             f'<rect x="{bx}" y="{by}" width="478" height="38" rx="9" fill="#161b22" stroke="#ffffff" stroke-opacity="0.07"/>'
-            f'<text x="{bx+14}" y="{by+24}" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">{_esc(repo)}</text>'
-            f'<text x="{bx+178}" y="{by+24}" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif" font-size="12.5" fill="#8b949e">{_esc(desc)}</text>'
+            f'<text x="{bx+14}" y="{by+24}" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">{_esc(repo_name)}</text>'
+            f'<text x="{bx+184}" y="{by+24}" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif" font-size="12.5" fill="#8b949e">{_esc(desc)}</text>'
             f'<circle cx="{bx+460}" cy="{by+19}" r="3.5" fill="#34d399"/>'
         )
 
@@ -691,6 +759,35 @@ def build_stats_section_svg(data: dict[str, Any]) -> str:
 </svg>"""
 
 
+def _update_readme_projects(recent_repos: list[dict[str, str]]) -> None:
+    readme_path = ROOT_DIR / "README.md"
+    if not readme_path.exists():
+        return
+    content = readme_path.read_text(encoding="utf-8")
+    start_tag = "<!-- PROJECTS:START -->"
+    end_tag = "<!-- PROJECTS:END -->"
+    if start_tag not in content or end_tag not in content:
+        return
+
+    rows = [
+        "| Project | Stack | Overview |",
+        "|---|---|---|",
+    ]
+    for item in recent_repos[:6]:
+        rows.append(
+            f"| **[{item['name']}]({item['url']})** | `{item['language']}` | {item['full']} |"
+        )
+    block = f"{start_tag}\n" + "\n".join(rows) + f"\n{end_tag}"
+    updated = re.sub(
+        rf"{re.escape(start_tag)}.*?{re.escape(end_tag)}",
+        block,
+        content,
+        flags=re.DOTALL,
+    )
+    if updated != content:
+        readme_path.write_text(updated, encoding="utf-8")
+
+
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     data = _fetch_profile_data()
@@ -715,6 +812,7 @@ def main() -> None:
         build_stats_section_svg(data),
         encoding="utf-8",
     )
+    _update_readme_projects(data["recent_repos"])
     print(
         f"Generated SVGs in {ASSETS_DIR} "
         f"(contribs={data['total_contribs']}, repos={data['public_repos']}, "
